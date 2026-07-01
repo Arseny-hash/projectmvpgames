@@ -119,7 +119,7 @@
             box-shadow: 0 0 20px rgba(0, 210, 255, 0.3), 0 10px 30px rgba(0, 0, 0, 0.6);
         }
 
-        /* Бесшовный чистый видео-плеер без лишних кнопок */
+        /* Бесшовный чистый видео-плеер без лишних кнопок YouTube */
         .video-container {
             position: relative;
             padding-bottom: 56.25%;
@@ -187,6 +187,7 @@
 </head>
 <body>
 
+    <!-- Шапка сайта -->
     <header>
         <div class="logo">Project <span>MVP</span> Games</div>
         <nav>
@@ -195,11 +196,13 @@
         </nav>
     </header>
 
+    <!-- Основной контент -->
     <div class="container">
         <h2>🔥 Лучшие Мировые Шутеры</h2>
         
         <div class="games-grid">
 
+            <!-- Игра 1: Сталкер 2 -->
             <div class="game-card">
                 <div class="video-container">
                     <iframe src="https://www.youtube.com/embed/SjSHeE44Nf4?modestbranding=1&rel=0&showinfo=0" allowfullscreen></iframe>
@@ -210,6 +213,7 @@
                 </div>
             </div>
 
+            <!-- Игра 2: Battlefield -->
             <div class="game-card">
                 <div class="video-container">
                     <iframe src="https://www.youtube.com/embed/WomvGvCH_L4?modestbranding=1&rel=0&showinfo=0" allowfullscreen></iframe>
@@ -220,26 +224,29 @@
                 </div>
             </div>
 
+            <!-- Игра 3: Cyberpunk 2077 -->
             <div class="game-card">
                 <div class="video-container">
                     <iframe src="https://www.youtube.com/embed/X9itUHe719A?modestbranding=1&rel=0&showinfo=0" allowfullscreen></iframe>
                 </div>
                 <div class="game-title-bar">
                     <div class="game-title">Cyberpunk 2077</div>
-                    <span class="game-genre">Action / FPS</span>
+                    <span class="game-genre">Action RPG</span>
                 </div>
             </div>
 
+            <!-- Игра 4: Call of Duty -->
             <div class="game-card">
                 <div class="video-container">
                     <iframe src="https://www.youtube.com/embed/pS9v6wHclN4?modestbranding=1&rel=0&showinfo=0" allowfullscreen></iframe>
                 </div>
                 <div class="game-title-bar">
-                    <div class="game-title">Call of Duty: BO6</div>
+                    <div class="game-title">Call of Duty</div>
                     <span class="game-genre">Экшен Шутер</span>
                 </div>
             </div>
 
+            <!-- Игра 5: Doom Eternal -->
             <div class="game-card">
                 <div class="video-container">
                     <iframe src="https://www.youtube.com/embed/2HOXL63SclM?modestbranding=1&rel=0&showinfo=0" allowfullscreen></iframe>
@@ -250,6 +257,7 @@
                 </div>
             </div>
 
+            <!-- Игра 6: Apex Legends -->
             <div class="game-card">
                 <div class="video-container">
                     <iframe src="https://www.youtube.com/embed/57Aco_G8V3c?modestbranding=1&rel=0&showinfo=0" allowfullscreen></iframe>
@@ -263,6 +271,7 @@
         </div>
     </div>
 
+    <!-- Подвал -->
     <footer>
         &copy; 2026 PROJECT MVP GAMES • projectmvpgames.com
     </footer>
